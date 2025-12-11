@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — CX & Loyalty Summit MENA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/CX-Loyalty-Summit-Mena.png" alt="CX & Loyalty Summit Logo" />
+        <div>
+          <h2 class="brand-title">CX & Loyalty Summit MENA</h2>
+          <p class="brand-sub">1–2 November 2023 • Dubai, UAE</p>
+        </div>
+      </div>
+
+      <nav class="menu" id="menu">
+        <a href="index.html">Home</a>
+        <a href="speakers.html">Speakers</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn-small">Register</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:10px">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container two-col">
+      <form class="form-card" onsubmit="submitForm(event)">
+        <h3>Contact & Registration</h3>
+
+        <label>Name</label>
+        <input type="text" required />
+
+        <label>Email</label>
+        <input type="email" required />
+
+        <label>Company</label>
+        <input type="text" />
+
+        <label>Message</label>
+        <textarea rows="4" style="padding:12px;border-radius:10px;border:1px solid var(--border)"></textarea>
+
+        <button class="btn-primary" type="submit">Send Message</button>
+        <p class="success-msg" id="successMsg">Thank you! We will contact you soon.</p>
+      </form>
+
+      <div class="info-card">
+        <h3>Contact Us</h3>
+        <p><strong>Phone:</strong> +971 4 243 4677</p>
+        <p><strong>Email:</strong> info@verve-management.com</p>
+        <p><strong>Location:</strong> Dubai, UAE</p>
+
+        <h4 style="margin-top:18px">Sponsorships</h4>
+        <p class="text-muted">For sponsorship packages, email <a href="mailto:info@verve-management.com">info@verve-management.com</a></p>
+
+        <h4 style="margin-top:12px">Prepared by</h4>
+        <p class="muted">Muniraj C — <a href="https://github.com/Muniraj2001" target="_blank" rel="noopener">github.com/Muniraj2001</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>CX & Loyalty Summit MENA</strong>
+        <p>1–2 Nov 2023 • Dubai, UAE</p>
+      </div>
+
+      <div>
+        <p>Verve Management</p>
+        <p>Email: info@verve-management.com</p>
+      </div>
+
+      <div>
+        <p>Prepared by: <strong>Muniraj C</strong></p>
+        <p>Portfolio:
+          <a href="https://github.com/Muniraj2001" target="_blank" rel="noopener">github.com/Muniraj2001</a>
+        </p>
+        <p>LinkedIn:
+          <a href="https://linkedin.com/in/muniraj-c-b716661aa" target="_blank" rel="noopener">linkedin.com/in/muniraj-c-b716661aa</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="copyright">© 2023 CX & Loyalty Summit MENA — All rights reserved.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
